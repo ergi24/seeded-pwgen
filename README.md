@@ -14,7 +14,7 @@ Sample output:
 K8v!pQ2mZ#7a
 ```
 
-The same length, seed, and charset always produce the same password.
+The same length, seed, and charset always produce the same password. Keep the seed with any fixture that depends on a specific output.
 
 ## Install
 
